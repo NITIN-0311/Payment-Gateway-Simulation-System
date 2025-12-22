@@ -1,0 +1,19 @@
+body{font-family:Arial;margin:0;padding:0;background:#f5f7fa}
+.app header{background:#1f6feb;color:white;padding:12px}
+.app header h2{margin:0;display:inline-block}
+.app header nav{display:inline-block;margin-left:20px}
+.app header nav button{margin-right:8px}
+.card{background:white;padding:16px;border-radius:6px;margin:16px}
+.form-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+.form-grid input, .form-grid textarea{padding:8px}
+.form-inline input{padding:8px;margin-right:8px}
+.two-pane{display:flex}
+.methods{width:200px;padding:12px;background:#fff;border-right:1px solid #ddd}
+.method-detail{flex:1;padding:12px}
+.three-pane{display:flex}
+.three-pane .methods{width:200px;padding:12px;background:#fff;border-right:1px solid #ddd}
+.three-pane .method-detail{flex:1;padding:12px}
+.three-pane .merchant-detail{width:260px;padding:12px;background:#fff;border-left:1px solid #ddd}
+.table{width:100%;border-collapse:collapse}
+.table th,.table td{border:1px solid #ddd;padding:8px}
+.msg{margin-top:12px;color:#333}
